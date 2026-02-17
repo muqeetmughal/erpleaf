@@ -7,8 +7,8 @@ Custom Frontend for Frappe
 You can install this app using the [bench](https://github.com/frappe/bench) CLI:
 
 ```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch develop
+cd frappe-bench
+bench get-app https://github.com/muqeetmughal/erpleaf --branch develop
 bench install-app erpleaf
 ```
 
